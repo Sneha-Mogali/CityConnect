@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Firebase config file inside src
+src/firebase.js
+src/firebase copy.js
